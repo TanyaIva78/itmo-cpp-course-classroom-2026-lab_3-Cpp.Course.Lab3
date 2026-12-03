@@ -1,5 +1,14 @@
 add_library(body_core STATIC
-        src/body.cpp
+        src/world.cpp
+        include/lab3/body/sphere.hpp
+        include/lab3/body/box.hpp
+        include/lab3/body/cylinder.hpp
+        include/lab3/body/world.hpp
+        src/sphere.cpp
+        src/cylinder.cpp
+        src/box.cpp
+        src/world.cpp
+
 )
 
 target_link_libraries(body_core PRIVATE project_warnings)
