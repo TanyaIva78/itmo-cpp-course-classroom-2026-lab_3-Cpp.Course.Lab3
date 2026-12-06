@@ -172,8 +172,7 @@ int main()
 
                 // Создаём цилиндр и передаём во владение миру
                 world.addBody(std::make_unique<Cylinder>(radius, height, density));
-                std::cout << "Added cylinder: r=" << radius << ", h=" << height
-                          << ", density=" << density << "\n";
+                std::cout << "Added cylinder: r=" << radius << ", h=" << height << ", density=" << density << "\n";
             }
             // Если после add написали неизвестную фигуру
             else

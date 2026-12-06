@@ -1,4 +1,4 @@
-#include <catch2/catch_approx.hpp>     // Для удобного сравнения дробных чисел с погрешностью (Approx)
+#include <catch2/catch_approx.hpp>      // Для удобного сравнения дробных чисел с погрешностью (Approx)
 #include <catch2/catch_test_macros.hpp> // Основные макросы тестов (TEST_CASE, REQUIRE)
 #include <memory>                       // Для создания умных указателей (std::make_unique)
 #include <numbers>                      // Для стандартного числа Пи (std::numbers::pi)
@@ -116,7 +116,6 @@ TEST_CASE("Проверка расчётов World для нескольких �
     REQUIRE(w.totalMass() == Approx(mBox + mSphere));
     REQUIRE(w.avgMass() == Approx((mBox + mSphere) / 2.0));
     REQUIRE(w.avgDensity() == Approx((mBox + mSphere) / (vBox + vSphere)));
-
 
     REQUIRE(w.minMass() == Approx(mBox));
     REQUIRE(w.maxMass() == Approx(mSphere));

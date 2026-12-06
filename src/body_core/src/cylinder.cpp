@@ -36,4 +36,3 @@ std::string Cylinder::describe() const
 }
 
 } // namespace lab3::body
-

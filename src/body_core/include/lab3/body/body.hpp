@@ -3,10 +3,10 @@
 
 namespace lab3::body
 {
-//объявняем класс твердых тел
-class RigidBody {
-public:
-
+// объявняем класс твердых тел
+class RigidBody
+{
+  public:
     explicit RigidBody(double density) : m_density(density) {}
 
     // Виртуальный деструктор
@@ -27,7 +27,7 @@ public:
         return m_density * volume();
     }
 
-private:
+  private:
     double m_density;
 };
 } // namespace lab3::body
